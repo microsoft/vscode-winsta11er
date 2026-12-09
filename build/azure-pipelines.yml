@@ -50,7 +50,7 @@ steps:
 
   - task: GitHubRelease@1
     inputs:
-      gitHubConnection: 'Microsoft'
+      gitHubConnection: Monaco
       repositoryName: '$(Build.Repository.Name)'
       action: 'create'
       target: '$(Build.SourceVersion)'
